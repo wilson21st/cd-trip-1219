@@ -247,5 +247,14 @@
     104.442
    ]
   }
- ]
+ ],
+ "date": "2026-12-19",
+ "tz": "Asia/Shanghai",
+ "langs": [
+  "yue"
+ ],
+ "deadline": {
+  "time": "16:45",
+  "label": "出发去机场"
+ }
 }
